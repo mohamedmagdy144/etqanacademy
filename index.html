@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0D4A42" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>رحلتي مع القرآن</title>
+    <script>
+      // Restore client-side routes redirected through GitHub Pages' 404.html.
+      (function () {
+        if (!window.location.search.startsWith('?/')) return;
+        var parts = window.location.search.slice(2).split('&');
+        var route = (parts.shift() || '').replace(/~and~/g, '&');
+        var query = parts.length ? '?' + parts.join('&').replace(/~and~/g, '&') : '';
+        window.history.replaceState(null, '', '/etqanacademy/' + route + query + window.location.hash);
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Readex+Pro:wght@300;400;500;600&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

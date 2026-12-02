@@ -1,0 +1,19 @@
+نشر موقع أكاديمية القرآن على GitHub Pages
+
+1) فك ضغط الملف.
+2) افتح مستودع GitHub: https://github.com/mohamedmagdy144/etqanacademy
+3) احذف الملفات القديمة من المستودع أو استبدلها بمحتويات هذا المجلد. ارفع محتويات المجلد مباشرة إلى جذر المستودع، وليس المجلد نفسه.
+4) تأكد أن مجلد .github موجود وأن الملفات index.html و package.json في الجذر.
+5) اعمل Commit على فرع main.
+6) افتح Settings ثم Pages.
+7) في Build and deployment غيّر Source إلى GitHub Actions.
+8) افتح Actions وانتظر انتهاء workflow المسمى Deploy Quran Academy to GitHub Pages بعلامة خضراء.
+9) افتح https://mohamedmagdy144.github.io/etqanacademy/
+
+مهم:
+- لا تستخدم Deploy from a branch بعد إعداد GitHub Actions.
+- ملف .env.production يحتوي رابط Supabase ومفتاح publishable/anon مخصص للمتصفح، وليس service_role.
+- التطبيق يحتاج أن تكون قاعدة بيانات Supabase والمخطط migrations مهيئين. إذا ظهرت شاشة إعداد أو تعذر تسجيل الدخول، فهذه مشكلة إعداد Supabase وليست مشكلة GitHub Pages.
+- في Supabase > Authentication > URL Configuration، أضف رابط الموقع إلى Site URL و Redirect URLs:
+  https://mohamedmagdy144.github.io/etqanacademy/
+  https://mohamedmagdy144.github.io/etqanacademy/reset-password
