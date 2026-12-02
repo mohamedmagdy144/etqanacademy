@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+  <body>
+    <script>
+      (function () {
+        var base = '/etqanacademy/';
+        var path = window.location.pathname.startsWith(base)
+          ? window.location.pathname.slice(base.length)
+          : window.location.pathname.replace(/^\//, '');
+        var query = window.location.search ? '&' + window.location.search.slice(1) : '';
+        window.location.replace(base + '?/' + path.replace(/&/g, '~and~') + query + window.location.hash);
+      })();
+    </script>
+  </body>
+</html>
